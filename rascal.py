@@ -542,6 +542,8 @@ def listCommands():
     typewrite("dictation mode - Enters Dictation Mode.")
     press("enter")
     typewrite("exit dictation - Exits Dictation Mode.")
+    press("enter")
+    press("enter")
     typewrite("# ----- IMAGE MANIPULATION ----- #")
     press("enter")
     press("enter")
@@ -552,9 +554,6 @@ def listCommands():
     typewrite("   - rotate counterclockwise - Rotates the image counterclockwise.")
 
 ### --- MAIN CODE --- ###
-
-time.sleep(10)
-rotateCounterclockwise()
 
 while True:
     try:
