@@ -3,6 +3,8 @@ A voice-controlled (not generative) AI that runs on the user's PC!
 
 Can be used with Modrinth, Discord, browsers and Steam. Can also manipulate images!
 
+## WARNING: Most Steam functions are currently completely broken! This is because they required the access token, and the method I used to get it got patched. A fix will probably eventually be pushed, but at this time, it is recommended to not use Steam.
+
 Windows only.
 
 ## Install Guide (releases)
